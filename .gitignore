@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+.venv-1/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Output files
+agent_outputs/
